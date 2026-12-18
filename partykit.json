@@ -1,0 +1,5 @@
+{
+  "name": "kaloot-server",
+  "main": "party/index.ts",
+  "compatibilityDate": "2026-01-01"
+}
